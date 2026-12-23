@@ -1,5 +1,5 @@
 // Kur lėktuvas: offline cache. Pakeitus failus, padidink versiją.
-const V = 'kur-lektuvas-v1';
+const V = 'kur-lektuvas-202612231713';
 const SHELL = ['./', './index.html', './data.json', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './apple-touch-icon.png', './fonts/b612-400.woff2', './fonts/b612-700.woff2'];
 self.addEventListener('install', e => {
